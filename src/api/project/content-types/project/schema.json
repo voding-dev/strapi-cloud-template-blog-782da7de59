@@ -42,13 +42,13 @@
       ]
     },
     "projectName": {
-      "type": "string"
+      "type": "text"
     },
     "projectYear": {
-      "type": "string"
+      "type": "text"
     },
     "projectDescription": {
-      "type": "string"
+      "type": "text"
     },
     "projectScope": {
       "type": "richtext"

@@ -35,16 +35,16 @@
       ]
     },
     "projectName": {
-      "type": "string"
+      "type": "text"
     },
     "category": {
-      "type": "string"
+      "type": "text"
     },
     "client": {
-      "type": "string"
+      "type": "text"
     },
     "year": {
-      "type": "string"
+      "type": "text"
     },
     "description": {
       "type": "text"

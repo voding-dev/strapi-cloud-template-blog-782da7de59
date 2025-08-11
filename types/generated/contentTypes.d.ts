@@ -550,8 +550,8 @@ export interface ApiProjectShowcaseProjectShowcase
     draftAndPublish: true;
   };
   attributes: {
-    category: Schema.Attribute.String;
-    client: Schema.Attribute.String;
+    category: Schema.Attribute.Text;
+    client: Schema.Attribute.Text;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -567,14 +567,14 @@ export interface ApiProjectShowcaseProjectShowcase
     > &
       Schema.Attribute.Private;
     position: Schema.Attribute.Integer;
-    projectName: Schema.Attribute.String;
+    projectName: Schema.Attribute.Text;
     publishedAt: Schema.Attribute.DateTime;
     tags: Schema.Attribute.JSON;
     thumbnail: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
-    year: Schema.Attribute.String;
+    year: Schema.Attribute.Text;
   };
 }
 
@@ -621,13 +621,13 @@ export interface ApiProjectProject extends Struct.CollectionTypeSchema {
     >;
     outcome: Schema.Attribute.Text;
     process: Schema.Attribute.Text;
-    projectDescription: Schema.Attribute.String;
+    projectDescription: Schema.Attribute.Text;
     projectLogo: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
     >;
-    projectName: Schema.Attribute.String;
+    projectName: Schema.Attribute.Text;
     projectScope: Schema.Attribute.RichText;
-    projectYear: Schema.Attribute.String;
+    projectYear: Schema.Attribute.Text;
     publishedAt: Schema.Attribute.DateTime;
     retainer: Schema.Attribute.Boolean;
     thumbnail: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
