@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "project_showcases",
+  "info": {
+    "singularName": "project-showcase",
+    "pluralName": "project-showcases",
+    "displayName": "ProjectShowcase"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "position": {
+      "type": "integer"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "projectName": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "client": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "tags": {
+      "type": "json"
+    }
+  }
+}
