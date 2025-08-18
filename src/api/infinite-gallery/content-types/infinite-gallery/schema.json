@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "infinite_galleries",
+  "info": {
+    "singularName": "infinite-gallery",
+    "pluralName": "infinite-galleries",
+    "displayName": "InfiniteGallery"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Agritourism",
+        "Automotive",
+        "Nature",
+        "Portraits",
+        "Landscapes",
+        "Products"
+      ]
+    },
+    "year": {
+      "type": "text"
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "vimeoLinkJSON": {
+      "type": "json"
+    }
+  }
+}

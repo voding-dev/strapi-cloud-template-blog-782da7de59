@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "the_offer_showreels",
+  "info": {
+    "singularName": "the-offer-showreel",
+    "pluralName": "the-offer-showreels",
+    "displayName": "TheOfferShowreel"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "videoShowreel": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "GIFShowreel": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

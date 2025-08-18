@@ -1,0 +1,106 @@
+{
+  "kind": "collectionType",
+  "collectionName": "portfolio_featured_works",
+  "info": {
+    "singularName": "portfolio-featured-work",
+    "pluralName": "portfolio-featured-works",
+    "displayName": "PortfolioFeaturedWork"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "position": {
+      "type": "integer"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "projectLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "projectName": {
+      "type": "text"
+    },
+    "projectYear": {
+      "type": "text"
+    },
+    "projectDescription": {
+      "type": "text"
+    },
+    "projectScope": {
+      "type": "richtext"
+    },
+    "mainGallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Agritourism",
+        "Automotive",
+        "Nature",
+        "Portraits",
+        "Landscapes",
+        "Products"
+      ]
+    },
+    "context": {
+      "type": "text"
+    },
+    "process": {
+      "type": "text"
+    },
+    "outcome": {
+      "type": "text"
+    },
+    "lessons": {
+      "type": "text"
+    },
+    "behindTheScenes": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "vimeoLinkJSON": {
+      "type": "json"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "homepage_recent_works",
+  "info": {
+    "singularName": "homepage-recent-work",
+    "pluralName": "homepage-recent-works",
+    "displayName": "HomepageRecentWork"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "position": {
+      "type": "integer"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "gallery": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "projectName": {
+      "type": "text"
+    },
+    "category": {
+      "type": "text"
+    },
+    "client": {
+      "type": "text"
+    },
+    "year": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "tags": {
+      "type": "json"
+    }
+  }
+}
