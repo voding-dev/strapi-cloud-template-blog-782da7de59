@@ -762,6 +762,7 @@ export interface ApiTheOfferRetainerWorkTheOfferRetainerWork
       'images' | 'files' | 'videos' | 'audios',
       true
     >;
+    outcome: Schema.Attribute.Text;
     position: Schema.Attribute.Integer;
     process: Schema.Attribute.Text;
     projectDescription: Schema.Attribute.String;

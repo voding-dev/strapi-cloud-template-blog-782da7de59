@@ -86,6 +86,9 @@
     "lessons": {
       "type": "text"
     },
+    "outcome": {
+      "type": "text"
+    },
     "behindTheScenes": {
       "type": "media",
       "multiple": true,
